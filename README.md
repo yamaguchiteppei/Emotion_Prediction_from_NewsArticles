@@ -1,0 +1,2 @@
+# Emotion_Prediction_from_NewsArticles
+ニュース記事の内容から100人の読者の感情を予測するアプリです。
